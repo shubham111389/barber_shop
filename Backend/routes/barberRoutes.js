@@ -11,3 +11,5 @@ router.post("/", protect, authorize("owner", "admin"), asyncHandler(barber.creat
 router.put("/:id", protect, authorize("owner", "admin"), asyncHandler(barber.updateBarber));
 
 export default router;
+
+/*new changes*/
